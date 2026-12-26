@@ -1,5 +1,12 @@
 # Safety-Aware Diffusion Planning — Phase 2
 
+## Driving animation
+
+[![Open-loop replay of baseline and collision-guided trajectories](videos/phase2_baseline_vs_guided.gif)](videos/phase2_baseline_vs_guided.mp4)
+
+Open-loop replay of one scenario, not a closed-loop simulation.
+[View the MP4](videos/phase2_baseline_vs_guided.mp4)
+
 ## Project overview
 
 This project extends our Phase 1 reproduction experiments
@@ -97,24 +104,6 @@ A positive ADE change means guidance reduced the error.
 | 50 | `f8e61985277e56be` | 46.6386 | 46.5970 | +0.0416 | 92.4917 | 92.4144 |
 
 </details>
-
-## Performance figures
-
-### Phase2 Accuracy
-![phase2_accuracy](figures/phase2_accuracy.png)
-
-### Phase2 Improvement Distribution
-![phase2_improvement_distribution](figures/phase2_improvement_distribution.png)
-
-### Phase2 Runtime
-![phase2_runtime](figures/phase2_runtime.png)
-
-### Phase2 Scenario Errors
-![phase2_scenario_errors](figures/phase2_scenario_errors.png)
-
-## Driving animations
-
-- [View phase2_baseline_vs_guided.mp4](videos/phase2_baseline_vs_guided.mp4)
 
 ## Methodology
 
