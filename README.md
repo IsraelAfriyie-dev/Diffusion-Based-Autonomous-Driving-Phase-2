@@ -40,6 +40,14 @@ The mean gains are concentrated in a few scenarios: two of the 50 account
 for about 89% of the net mean ADE reduction, and the median per-scenario
 ADE change is approximately zero.
 
+### ADE by scenario
+
+![Baseline and collision-guided ADE for 11 selected scenarios](figures/phase2_ade_selected_scenarios.png)
+
+ADE in metres (lower is better). The graph shows 11 selected scenarios
+(1, 3, 4, 7, 19, 21, 27, 33, 41, 43 and 50), not all 50; every scenario is
+listed in the table below.
+
 ### Results for all 50 scenarios
 
 Full data, including runtime and trajectory shift:
